@@ -1,0 +1,30 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix twin: <https://ecopunk.org/ontology/twin#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/trichoglossus-moluccanus> a eco:PsittacineSpecimen ;
+    dct:title "Trichoglossus moluccanus (Rainbow Lorikeet)" ;
+    dwc:scientificName "Trichoglossus moluccanus" ;
+    dwc:vernacularName "Rainbow lorikeet" ;
+    dwc:order "Psittaciformes" ;
+    dwc:family "Psittacidae" ;
+    eco:bodyPlan "psittacine" ;
+    eco:bodyLengthM "0.3"^^xsd:decimal ;
+    eco:wingspanM "0.46"^^xsd:decimal ;
+    eco:adultMassKg "0.13"^^xsd:decimal ;
+    eco:groundContact "zygodactyl_toe_y_0" ;
+    eco:nonViolent true ;
+    eco:crestStyle "cap" ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/trichoglossus-moluccanus#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/trichoglossus-moluccanus#socket_beak> ;
+    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/trichoglossus-moluccanus#twin-family> .
+
+<https://ecopunk.org/entity/taxa/trichoglossus-moluccanus#twin-family> a twin:TwinFamilyManifest ;
+    twin:primaryPhenotype "adult" ;
+    twin:dimorphic false ;
+    twin:sexMorph <https://ecopunk.org/entity/taxa/trichoglossus-moluccanus#sex-male> , <https://ecopunk.org/entity/taxa/trichoglossus-moluccanus#sex-female> .
+
+<https://ecopunk.org/entity/taxa/trichoglossus-moluccanus#sex-male> a twin:SexMorph ; twin:sex "male" ; twin:note "Blue head, green back, orange breast, blue belly, and a red bill." .
+<https://ecopunk.org/entity/taxa/trichoglossus-moluccanus#sex-female> a twin:SexMorph ; twin:sex "female" ; twin:note "Same rainbow pattern; the sexes are not separable in the field." .

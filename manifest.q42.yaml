@@ -1,0 +1,37 @@
+schema: "yaml-ld-q42/v2"
+"@id": "https://ecopunk.org/entity/taxa/trichoglossus-moluccanus"
+"@type": "HypermediaAssetManifest"
+name: "trichoglossus-moluccanus"
+slug: "trichoglossus-moluccanus"
+title: "Trichoglossus moluccanus (Rainbow Lorikeet)"
+domain: "biosphere"
+fiction: false
+export_ai_tools: true
+dcterms:title: "Trichoglossus moluccanus (Rainbow Lorikeet)"
+dcterms:creator: "Timothy Charles Holborn"
+dcterms:license: "CC-BY-NC-ND-4.0"
+human_rights_governance:
+  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  moral_rights_protected: true
+computational_strata:
+  L0: "continuum_contact_ground_or_plinth_m64"
+  L1: "skl2_articulated_joint_tree"
+  L2: "soft_tissue_or_mechanism_mrp1"
+  L3: "material_chemistry_bsdf"
+  L4: "cellular_or_service_hygiene_layer"
+  L5: "ecological_or_civic_socket_graph"
+  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_emf_coupling"
+artifacts:
+  hmc: "dist/trichoglossus-moluccanus.hmc"
+  primary_10d: "dist/trichoglossus-moluccanus-pbr.10d"
+  gtop_q42: "dist/trichoglossus-moluccanus-gtop.q42"
+  lore_q42: "dist/taxon.q42"
+twin_family_manifest:
+  schema: "TwinFamilyManifest/v1"
+  primary_phenotype: "adult"
+  dimorphic: false
+  sex_morphs:
+    - id: "male"
+      note: "Blue head, green back, orange breast, blue belly, and a red bill."
+    - id: "female"
+      note: "Same rainbow pattern; the sexes are not separable in the field."

@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/trichoglossus-moluccanus> a eco:PsittacineSpecimen ;
+    dct:title "Trichoglossus moluccanus (Rainbow Lorikeet)" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/trichoglossus-moluccanus#taxon> .

@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "trichoglossus-moluccanus",
+  "domain": "biosphere",
+  "work_packet": "TW-19",
+  "entity_iri": "https://ecopunk.org/entity/taxa/trichoglossus-moluccanus",
+  "entry_source": "source/trichoglossus-moluccanus.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
