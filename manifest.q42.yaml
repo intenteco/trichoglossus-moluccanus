@@ -35,3 +35,13 @@ twin_family_manifest:
       note: "Blue head, green back, orange breast, blue belly, and a red bill."
     - id: "female"
       note: "Same rainbow pattern; the sexes are not separable in the field."
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:eb5f9b7acfed21fe4c09cfb8bc271422fa85cec95418dc7a253fcf9aee8bfd31"
+  pre_upgrade_sha256: "eb5f9b7acfed21fe4c09cfb8bc271422fa85cec95418dc7a253fcf9aee8bfd31"
