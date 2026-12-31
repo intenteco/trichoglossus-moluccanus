@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 231424,
-    "path": "\\\\?\\C:\\github\\eco-intent\\trichoglossus-moluccanus\\dist\\trichoglossus-moluccanus.10d",
+    "path": "\\/?/<workspace>/eco-intent\\trichoglossus-moluccanus/dist\\trichoglossus-moluccanus.10d",
     "sha256": "de48cd4a560dff9cc4a77eed1afd672978064ef86f73f6b9d2706962e6729c0d"
   },
   "textures": {

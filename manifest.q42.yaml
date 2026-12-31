@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/trichoglossus-moluccanus"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/trichoglossus-moluccanus"
 "@type": "HypermediaAssetManifest"
 name: "trichoglossus-moluccanus"
 slug: "trichoglossus-moluccanus"
@@ -45,3 +45,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:eb5f9b7acfed21fe4c09cfb8bc271422fa85cec95418dc7a253fcf9aee8bfd31"
   pre_upgrade_sha256: "eb5f9b7acfed21fe4c09cfb8bc271422fa85cec95418dc7a253fcf9aee8bfd31"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0266, 0.0, -0.1564]
+  aabb_max_m: [0.0266, 0.1736, 0.1352]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
