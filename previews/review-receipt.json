@@ -19,7 +19,7 @@
       0.08677999675273895,
       -0.010569997131824493
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 25,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 15024,
     "vertex_count": 7594,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 231424,
-    "path": "\\/?/<workspace>/eco-intent\\trichoglossus-moluccanus/dist\\trichoglossus-moluccanus.10d",
-    "sha256": "de48cd4a560dff9cc4a77eed1afd672978064ef86f73f6b9d2706962e6729c0d"
+    "bytes": 2175296,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\trichoglossus-moluccanus\\cubic_exhibit\\export\\trichoglossus-moluccanus-pbr.10d",
+    "sha256": "b4ecdead265debb1e10a49607eaa63734db6fa062e4e57841ef510b07f022a1d"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 129993,
+      "bytes": 4774856,
       "camera_distance_applied": 0.4846481680870056,
       "camera_distance_requested": 0.4846481680870056,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "40b094df8fec6fe5a8fd04b5ac3b11534d199dbdc793e9e9ae32699a9e54faf0",
+      "sha256": "7cf4ce332c0d0950adb45a1444c1799cd75e4815092b69bdfe5a785d4ea813af",
       "width": 2048
     },
     {
-      "bytes": 141871,
+      "bytes": 4757781,
       "camera_distance_applied": 0.4846481680870056,
       "camera_distance_requested": 0.4846481680870056,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "a73837f7f863773da40d95fbee72d4d12d2cbb9bdfdd84fd64bec6a9000e5b66",
+      "sha256": "8eeb94f8b0bf221fbf27f838a1215dd2d60c7b07e5f9f3ebe64c79e5d994b9dc",
       "width": 2048
     },
     {
-      "bytes": 126902,
+      "bytes": 4739303,
       "camera_distance_applied": 0.4846481680870056,
       "camera_distance_requested": 0.4846481680870056,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "71695dc6e4ad9a2567e9f3add6ec9c6be3dbdbeac30b5889551d9a86992b0f7c",
+      "sha256": "8b9e4ea7ceb778293b0749672d9c5167520fd2bf872af888e966031959ecfb68",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-19",
-  "slug": "trichoglossus-moluccanus",
-  "inspected_by_generator": false
+  ]
 }
