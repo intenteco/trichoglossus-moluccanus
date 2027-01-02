@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 3.8776254653930664,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1458048,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_trichoglossus-moluccanus_j4vwfiza\\trichoglossus-moluccanus-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\trichoglossus-moluccanus\\dist\\trichoglossus-moluccanus-pbr.10d",
     "sha256": "4dee43748b174bfddce11e15ce10007e6680349c06264882012dd1c6157225d1"
   },
   "textures": {
     "asset_key": "outputs/trichoglossus-moluccanus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_trichoglossus-moluccanus_j4vwfiza\\stage\\trichoglossus-moluccanus.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\trichoglossus-moluccanus\\dist\\trichoglossus-moluccanus.hmc",
     "hmc_sha256": "526dedd80400c15b0744e394fb3c7a6270cf9af257b05f3f58fabbac34a648dd",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4768332,
+      "bytes": 681129,
       "camera_distance_applied": 3.8776254653930664,
       "camera_distance_requested": 3.8776254653930664,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "537e3d29262815e5273032495d80a62bf962481ef528ee0153191ac06664c6ee",
-      "width": 2048
+      "height": 768,
+      "sha256": "c2821421a016d4e16574395058a5c062d5c1f7688f96a0bcb6fbff242a276b46",
+      "width": 768
     },
     {
-      "bytes": 4778603,
+      "bytes": 685025,
       "camera_distance_applied": 3.8776254653930664,
       "camera_distance_requested": 3.8776254653930664,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "2c24500f582b5a13edeb4f0ea73381bc022395414fde6f48bfd916862f71f094",
-      "width": 2048
+      "height": 768,
+      "sha256": "dc54f703c34292f0e6663a0a628f939fbc9080f26f88439d71f46c910d13c43c",
+      "width": 768
     },
     {
-      "bytes": 4760165,
+      "bytes": 681429,
       "camera_distance_applied": 3.8776254653930664,
       "camera_distance_requested": 3.8776254653930664,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "f78af07865d5b0962902deaa020beeebadb31d8989a181948d01beeb39f5f530",
-      "width": 2048
+      "height": 768,
+      "sha256": "ab581cd406332b053e2c4728c8fb842574aaf5ddff48913653a9ef0f3f6a67e8",
+      "width": 768
     }
   ]
 }
