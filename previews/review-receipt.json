@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1458048,
-    "path": "\\\\?\\C:\\github\\eco-intent\\trichoglossus-moluccanus\\dist\\trichoglossus-moluccanus-pbr.10d",
+    "path": "trichoglossus-moluccanus/dist/trichoglossus-moluccanus-pbr.10d",
     "sha256": "4dee43748b174bfddce11e15ce10007e6680349c06264882012dd1c6157225d1"
   },
   "textures": {
     "asset_key": "outputs/trichoglossus-moluccanus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\trichoglossus-moluccanus\\dist\\trichoglossus-moluccanus.hmc",
+    "hmc_path": "trichoglossus-moluccanus/dist/trichoglossus-moluccanus.hmc",
     "hmc_sha256": "526dedd80400c15b0744e394fb3c7a6270cf9af257b05f3f58fabbac34a648dd",
     "requested": 2,
     "resident": 2
